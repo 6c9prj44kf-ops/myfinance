@@ -1,0 +1,837 @@
+👾 [DEBUG][2026-11-17 05:54:54.053 +0000][AppLogger: 35]: Log for log file initialization
+👾 [DEBUG][2026-11-17 05:54:54.058 +0000][AppMetricaService: 142]: User puid updated: Optional("1125280583")
+👾 [DEBUG][2026-11-17 05:54:54.120 +0000][AppRatingManager: 59]: Incremented launch count: Property<Int>(getter: (Function), setter: (Function))
+👾 [DEBUG][2026-11-17 05:54:54.179 +0000][AppMetricaService: 131]: User status updated (hasPlus: nil, hasPlus: nil
+📗 [INFO][2026-11-17 05:54:54.196 +0000][PermissionManager: 23]: Starting permissions request flow
+📗 [INFO][2026-11-17 05:54:54.202 +0000][PermissionManager: 87]: Push permission granted: false
+📗 [INFO][2026-11-17 05:54:54.209 +0000][PermissionManager: 104]: Notification settings: <UNNotificationSettings: 0x12f6ac280; authorizationStatus: Denied, notificationCenterSetting: Disabled, soundSetting: Disabled, badgeSetting: Disabled, lockScreenSetting: Disabled, carPlaySetting: NotSupported, remoteNotifications: Disabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: NotSupported, alertSetting: Disabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: WhenAuthenticated, alertStyle: None, groupingSetting: Default providesAppNotificationSettings: No>
+📗 [INFO][2026-11-17 05:54:54.211 +0000][PermissionManager: 106]: Authorization status: UNAuthorizationStatus(rawValue: 1)
+👾 [DEBUG][2026-11-17 05:54:54.215 +0000][AppMetricaService: 91]:     Pulse: configuration has been set
+    histogramPrefix: IALICEAPP
+    uuid: Optional("d7741752855b48c9963dda1c0fbba2e1")
+    variations: Optional(["ab-1217513": "1217513", "ab-1233158": "1233158", "ab-1229598": "1229598", "ab-1145139": "1145139", "ab-950035": "950035", "ab-1287409": "1287409", "ab-1352036": "1352036", "ab-1173904": "1173904", "ab-956122": "956122", "ab-1215900": "1215900", "ab-1217762": "1217762", "ab-1245778": "1245778", "ab-1288686": "1288686", "ab-945524": "945524", "ab-1208695": "1208695", "ab-1356994": "1356994", "ab-1341319": "1341319", "ab-1367188": "1367188", "ab-1283447": "1283447", "ab-1357498": "1357498", "ab-1346811": "1346811"])
+📗 [INFO][2026-11-17 05:54:54.319 +0000][AppMetricaReporter: 72]: Performance.Did.Finish.Launch: ["time_from_launch": 720]
+📗 [INFO][2026-11-17 05:54:54.320 +0000][AppMetricaReporter: 72]: Technical.Permission.Granted: ["type": "location", "isGranted": 1]
+📗 [INFO][2026-11-17 05:54:54.321 +0000][AppMetricaReporter: 72]: Technical.Permission.Requested: ["type": "push_notifications"]
+📗 [INFO][2026-11-17 05:54:54.321 +0000][AppMetricaReporter: 72]: Technical.Permission.Granted: ["isGranted": 0, "type": "push_notifications"]
+📗 [INFO][2026-11-17 05:54:54.322 +0000][AppMetricaReporter: 72]: Technical.Permission.Requested: ["type": "microphone"]
+📗 [INFO][2026-11-17 05:54:54.324 +0000][AppMetricaReporter: 72]: Technical.AppLaunch.Metadata: ["push_notifications": "declined", "app_tracking_transparency": "declined", "custom_session_id": "F42FA41A-58F2-44ED-97D0-9B9DA4177678", "microphone": "undetermined", "location": "granted", "camera": "undetermined"]
+📗 [INFO][2026-11-17 05:54:54.337 +0000][AppMetricaReporter: 72]: plus_pay_sdk_provide_user_status_start: nil
+📗 [INFO][2026-11-17 05:54:54.348 +0000][AppMetricaReporter: 72]: Performance.Quark.Init.Start: ["time_from_launch": 1001]
+📗 [INFO][2026-11-17 05:54:54.429 +0000][AppMetricaPushService: 46]: #push: AppMetrica activated, setting up push handlers.
+👾 [DEBUG][2026-11-17 05:54:54.871 +0000][QuarkInitializerImpl: 213]: Sounds successfully copied to working directory
+🤓 [VERBOSE][2026-11-17 05:54:54.871 +0000][QuarkInitializerImpl: 218]: INIT: building objc wrapper
+🤓 [VERBOSE][2026-11-17 05:54:54.871 +0000][QuarkInitializerImpl: 221]: INIT: init in native
+[2026-11-17 08:54:54.875] [threading] [info] [asio_callback_pool.cpp:249] AsioCallbackPool quarkPool: Update config null
+[2026-11-17 08:54:54.876] [threading] [info] [asio_callback_pool.cpp:966] AsioCallbackPool quarkPool: Start new 4 thread(s). Total 4 regular threads and 0 extra
+[2026-11-17 08:54:54.876] [threading] [info] [asio_callback_pool.cpp:486] AsioCallbackPool quarkPool[1]: Start shared thread
+[2026-11-17 08:54:54.876] [threading] [info] [asio_callback_pool.cpp:486] AsioCallbackPool quarkPool[2]: Start shared thread
+[2026-11-17 08:54:54.876] [threading] [info] [asio_callback_pool.cpp:486] AsioCallbackPool quarkPool[3]: Start shared thread
+[2026-11-17 08:54:54.876] [threading] [info] [asio_callback_pool.cpp:486] AsioCallbackPool quarkPool[4]: Start shared thread
+[2026-11-17 08:54:54.876] [threading] [info] [asio_callback_pool.cpp:343] AsioCallbackPool quarkPool: Watchdog extra thread stop time changed from 5000s to 500s
+[2026-11-17 08:54:54.880] [sdk] [info] [config_capability.cpp:39] Initialized config capability
+[2026-11-17 08:54:54.880] [threading] [info] [asio_callback_pool.cpp:249] AsioCallbackPool quarkPool: Update config {"statisticSampeRate":1.0}
+🤓 [VERBOSE][2026-11-17 05:54:54.895 +0000][QuarkInitializerImpl: 240]: INIT: building audio source
+📗 [INFO][2026-11-17 05:54:54.927 +0000][AppMetricaReporter: 72]: MetricaUUIDReceivingTimeout: ["timeout_ms": 0]
+💥 [ERROR][2026-11-17 05:54:54.928 +0000][AppMetricaReporter: 89]: Error: alicedNoMetricaUid
+💥 [ERROR][2026-11-17 05:54:54.936 +0000][AppMetricaReporter: 89]: Error: alicedNoMetricaUid
+🤓 [VERBOSE][2026-11-17 05:54:55.345 +0000][QuarkInitializerImpl: 316]: INIT: building audio sink
+🤓 [VERBOSE][2026-11-17 05:54:55.346 +0000][QuarkInitializerImpl: 343]: INIT: building context
+🤓 [VERBOSE][2026-11-17 05:54:55.346 +0000][QuarkInitializerImpl: 352]: INIT: building permissions system
+🤓 [VERBOSE][2026-11-17 05:54:55.346 +0000][QuarkInitializerImpl: 368]: INIT: setup Alice
+👾 [DEBUG][2026-11-17 05:54:55.346 +0000][DefaultNotificationScheduler: 23]: DefaultNotificationScheduler initialized
+👾 [DEBUG][2026-11-17 05:54:55.348 +0000][AliceImpl: 480]: IO SDK state updated to AliceStateEnumWrapper(rawValue: 0)
+🤓 [VERBOSE][2026-11-17 05:54:55.348 +0000][AliceImpl: 143]: Setting aliceModel to base, hackMode: nil
+🤓 [VERBOSE][2026-11-17 05:54:55.348 +0000][QuarkInitializerImpl: 446]: INIT: setup Core Object
+👾 [DEBUG][2026-11-17 05:54:55.349 +0000][DefaultPermissionManager: 86]: Checking multiple permissions: [QuarkContracts.Permission.notifications, QuarkContracts.Permission.contacts, QuarkContracts.Permission.wifiConnection]
+👾 [DEBUG][2026-11-17 05:54:55.349 +0000][DefaultPermissionManager: 72]: Checking permission: notifications
+👾 [DEBUG][2026-11-17 05:54:55.349 +0000][QuarkImpl: 162]: QuarkImpl initialized
+👾 [DEBUG][2026-11-17 05:54:55.349 +0000][DefaultPermissionManager: 74]: Permission handler not found for: notifications
+🤓 [VERBOSE][2026-11-17 05:54:55.349 +0000][AliceImpl: 489]: Converted to AliceState idle
+🤓 [VERBOSE][2026-11-17 05:54:55.349 +0000][QuarkInitializerImpl: 476]: INIT: successfully set up
+👾 [DEBUG][2026-11-17 05:54:55.350 +0000][DefaultPermissionManager: 72]: Checking permission: contacts
+📗 [INFO][2026-11-17 05:54:55.350 +0000][QuarkService: 264]: Quark instance is successfully created & initialized
+👾 [DEBUG][2026-11-17 05:54:55.350 +0000][DefaultPermissionManager: 74]: Permission handler not found for: contacts
+🤓 [VERBOSE][2026-11-17 05:54:55.350 +0000][AliceImpl: 164]: Switch to state idle
+👾 [DEBUG][2026-11-17 05:54:55.350 +0000][DefaultPermissionManager: 72]: Checking permission: wifiConnection
+👾 [DEBUG][2026-11-17 05:54:55.351 +0000][DefaultPermissionManager: 74]: Permission handler not found for: wifiConnection
+📗 [INFO][2026-11-17 05:54:55.352 +0000][AppMetricaReporter: 72]: MetricaUUIDReceivingDelay: ["delay_ms": 451]
+👾 [DEBUG][2026-11-17 05:54:55.352 +0000][QuarkImpl: 754]: Attempting to register module: QuarkWebChatModuleImpl
+👾 [DEBUG][2026-11-17 05:54:55.352 +0000][QuarkImpl: 757]: Module registered and appended: QuarkWebChatModuleImpl
+📗 [INFO][2026-11-17 05:54:55.353 +0000][QuarkImpl: 759]: Quark is not started yet. Module QuarkWebChatModuleImpl will be started when Quark starts.
+👾 [DEBUG][2026-11-17 05:54:55.353 +0000][QuarkImpl: 754]: Attempting to register module: QuarkDeeplinksModuleImpl
+👾 [DEBUG][2026-11-17 05:54:55.354 +0000][QuarkImpl: 757]: Module registered and appended: QuarkDeeplinksModuleImpl
+📗 [INFO][2026-11-17 05:54:55.354 +0000][QuarkImpl: 759]: Quark is not started yet. Module QuarkDeeplinksModuleImpl will be started when Quark starts.
+👾 [DEBUG][2026-11-17 05:54:55.354 +0000][DeeplinksFeatureImpl: 61]: Add deeplinks listener: alice_app.QuarkService
+👾 [DEBUG][2026-11-17 05:54:55.355 +0000][QuarkImpl: 754]: Attempting to register module: QuarkVisionModuleImpl
+👾 [DEBUG][2026-11-17 05:54:55.355 +0000][QuarkImpl: 757]: Module registered and appended: QuarkVisionModuleImpl
+📗 [INFO][2026-11-17 05:54:55.355 +0000][QuarkImpl: 759]: Quark is not started yet. Module QuarkVisionModuleImpl will be started when Quark starts.
+👾 [DEBUG][2026-11-17 05:54:55.362 +0000][EventsRouterFeature: 29]: EventsRouterFeature initialized
+👾 [DEBUG][2026-11-17 05:54:55.363 +0000][QuarkImpl: 754]: Attempting to register module: QuarkRemindersModuleImpl
+👾 [DEBUG][2026-11-17 05:54:55.363 +0000][QuarkImpl: 757]: Module registered and appended: QuarkRemindersModuleImpl
+📗 [INFO][2026-11-17 05:54:55.363 +0000][QuarkImpl: 759]: Quark is not started yet. Module QuarkRemindersModuleImpl will be started when Quark starts.
+📗 [INFO][2026-11-17 05:54:55.363 +0000][SceneDelegate: 39]: Checking tracking authorization status
+🤓 [VERBOSE][2026-11-17 05:54:55.366 +0000][QuarkImpl: 220]: start: setup timezone
+📗 [INFO][2026-11-17 05:54:55.367 +0000][QuarkImpl: 404]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not contain pointer to native feature
+📗 [INFO][2026-11-17 05:54:55.368 +0000][QuarkImpl: 434]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.368 +0000][QuarkImpl: 461]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+👾 [DEBUG][2026-11-17 05:54:55.369 +0000][QuarkWebChatFeatureImpl: 261]: [QuarkWebChat]: Listener subscribed to web chat capabilities. listener: QuarkIOS.QuarkImpl
+📗 [INFO][2026-11-17 05:54:55.369 +0000][QuarkImpl: 529]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.370 +0000][QuarkImpl: 469]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.371 +0000][QuarkImpl: 538]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.372 +0000][QuarkImpl: 485]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.372 +0000][QuarkImpl: 493]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.373 +0000][QuarkImpl: 551]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.373 +0000][QuarkImpl: 563]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.374 +0000][QuarkImpl: 593]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.374 +0000][QuarkImpl: 580]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.375 +0000][QuarkImpl: 601]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.376 +0000][QuarkImpl: 609]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to AliceProSubscriptionCheckerConsumer
+👾 [DEBUG][2026-11-17 05:54:55.376 +0000][QuarkImpl: 617]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.377 +0000][QuarkImpl: 625]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to InternalConfigProviderConsumer
+📗 [INFO][2026-11-17 05:54:55.377 +0000][QuarkImpl: 501]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.378 +0000][QuarkImpl: 633]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.379 +0000][QuarkImpl: 650]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.379 +0000][QuarkImpl: 658]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.379 +0000][QuarkImpl: 666]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.380 +0000][QuarkImpl: 677]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.380 +0000][QuarkImpl: 693]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.380 +0000][QuarkImpl: 704]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.381 +0000][QuarkImpl: 712]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.381 +0000][QuarkImpl: 728]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.381 +0000][QuarkImpl: 736]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.381 +0000][QuarkImpl: 720]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.382 +0000][QuarkImpl: 744]: Feature QuarkWebChat.QuarkWebChatFeatureImpl does not conform to SkillsListener
+👾 [DEBUG][2026-11-17 05:54:55.387 +0000][DefaultPermissionManager: 100]: All permission checks completed with results: [QuarkContracts.Permission.contacts: QuarkContracts.PermissionStatus.denied, QuarkContracts.Permission.notifications: QuarkContracts.PermissionStatus.denied, QuarkContracts.Permission.wifiConnection: QuarkContracts.PermissionStatus.denied]
+📗 [INFO][2026-11-17 05:54:55.396 +0000][QuarkImpl: 434]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.396 +0000][QuarkImpl: 461]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.396 +0000][QuarkImpl: 452]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.396 +0000][QuarkImpl: 529]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.397 +0000][QuarkImpl: 469]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.397 +0000][QuarkImpl: 538]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.397 +0000][QuarkImpl: 572]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to AuthListener
+📗 [INFO][2026-11-17 05:54:55.398 +0000][QuarkImpl: 477]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to MetricaConsumer
+📗 [INFO][2026-11-17 05:54:55.398 +0000][QuarkImpl: 485]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.398 +0000][QuarkImpl: 493]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.399 +0000][QuarkImpl: 551]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.399 +0000][QuarkImpl: 563]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.400 +0000][QuarkImpl: 593]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.400 +0000][QuarkImpl: 580]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.400 +0000][QuarkImpl: 601]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.400 +0000][QuarkImpl: 609]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to AliceProSubscriptionCheckerConsumer
+👾 [DEBUG][2026-11-17 05:54:55.400 +0000][QuarkImpl: 617]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.401 +0000][QuarkImpl: 625]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to InternalConfigProviderConsumer
+📗 [INFO][2026-11-17 05:54:55.401 +0000][QuarkImpl: 501]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.401 +0000][QuarkImpl: 633]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.401 +0000][QuarkImpl: 650]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.402 +0000][QuarkImpl: 658]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.402 +0000][QuarkImpl: 666]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.402 +0000][QuarkImpl: 677]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.402 +0000][QuarkImpl: 693]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.403 +0000][QuarkImpl: 704]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.403 +0000][QuarkImpl: 712]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.403 +0000][QuarkImpl: 728]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.403 +0000][QuarkImpl: 736]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.404 +0000][QuarkImpl: 720]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.404 +0000][QuarkImpl: 744]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.404 +0000][QuarkImpl: 423]: Feature QuarkWebChat.AliceChatSettingsFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+📗 [INFO][2026-11-17 05:54:55.407 +0000][QuarkImpl: 434]: Feature QuarkWebChat.AppRatingFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.407 +0000][QuarkImpl: 461]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.407 +0000][QuarkImpl: 452]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.407 +0000][QuarkImpl: 529]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 469]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 538]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 572]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to AuthListener
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 477]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to MetricaConsumer
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 485]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 493]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 551]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.408 +0000][QuarkImpl: 563]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.410 +0000][QuarkImpl: 593]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.411 +0000][QuarkImpl: 580]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.411 +0000][QuarkImpl: 601]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.411 +0000][QuarkImpl: 609]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to AliceProSubscriptionCheckerConsumer
+👾 [DEBUG][2026-11-17 05:54:55.412 +0000][QuarkImpl: 617]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.412 +0000][QuarkImpl: 625]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to InternalConfigProviderConsumer
+📗 [INFO][2026-11-17 05:54:55.412 +0000][QuarkImpl: 501]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.413 +0000][QuarkImpl: 633]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.413 +0000][QuarkImpl: 650]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.413 +0000][QuarkImpl: 658]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.414 +0000][QuarkImpl: 666]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.414 +0000][QuarkImpl: 677]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.415 +0000][QuarkImpl: 693]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.415 +0000][QuarkImpl: 704]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.415 +0000][QuarkImpl: 712]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.416 +0000][QuarkImpl: 728]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.416 +0000][QuarkImpl: 736]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.416 +0000][QuarkImpl: 720]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.416 +0000][QuarkImpl: 744]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.417 +0000][QuarkImpl: 423]: Feature QuarkWebChat.AppRatingFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+📗 [INFO][2026-11-17 05:54:55.418 +0000][QuarkImpl: 396]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to LoggerConsumer
+📗 [INFO][2026-11-17 05:54:55.424 +0000][QuarkImpl: 434]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.424 +0000][QuarkImpl: 461]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.424 +0000][QuarkImpl: 452]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.425 +0000][QuarkImpl: 529]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.428 +0000][QuarkImpl: 469]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.428 +0000][QuarkImpl: 538]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.429 +0000][QuarkImpl: 572]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to AuthListener
+📗 [INFO][2026-11-17 05:54:55.429 +0000][QuarkImpl: 477]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to MetricaConsumer
+📗 [INFO][2026-11-17 05:54:55.430 +0000][QuarkImpl: 485]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.430 +0000][QuarkImpl: 493]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.430 +0000][QuarkImpl: 551]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.431 +0000][QuarkImpl: 563]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.431 +0000][QuarkImpl: 593]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.431 +0000][QuarkImpl: 580]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.431 +0000][QuarkImpl: 601]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.432 +0000][QuarkImpl: 609]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to AliceProSubscriptionCheckerConsumer
+👾 [DEBUG][2026-11-17 05:54:55.432 +0000][QuarkImpl: 617]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.432 +0000][QuarkImpl: 625]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to InternalConfigProviderConsumer
+📗 [INFO][2026-11-17 05:54:55.432 +0000][QuarkImpl: 501]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.432 +0000][QuarkImpl: 633]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.433 +0000][QuarkImpl: 650]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.433 +0000][QuarkImpl: 658]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.433 +0000][QuarkImpl: 666]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.433 +0000][QuarkImpl: 677]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.433 +0000][QuarkImpl: 693]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.433 +0000][QuarkImpl: 704]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.434 +0000][QuarkImpl: 712]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.434 +0000][QuarkImpl: 728]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.434 +0000][QuarkImpl: 736]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.434 +0000][QuarkImpl: 720]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.434 +0000][QuarkImpl: 744]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.434 +0000][QuarkImpl: 423]: Feature QuarkDeeplinks.DeeplinkFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+📗 [INFO][2026-11-17 05:54:55.435 +0000][QuarkImpl: 396]: Feature QuarkVision.VisionFeatureImpl does not conform to LoggerConsumer
+📗 [INFO][2026-11-17 05:54:55.435 +0000][QuarkImpl: 434]: Feature QuarkVision.VisionFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.436 +0000][QuarkImpl: 461]: Feature QuarkVision.VisionFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.436 +0000][QuarkImpl: 452]: Feature QuarkVision.VisionFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.436 +0000][QuarkImpl: 529]: Feature QuarkVision.VisionFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.436 +0000][QuarkImpl: 469]: Feature QuarkVision.VisionFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.436 +0000][QuarkImpl: 538]: Feature QuarkVision.VisionFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.436 +0000][QuarkImpl: 572]: Feature QuarkVision.VisionFeatureImpl does not conform to AuthListener
+📗 [INFO][2026-11-17 05:54:55.436 +0000][QuarkImpl: 477]: Feature QuarkVision.VisionFeatureImpl does not conform to MetricaConsumer
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 485]: Feature QuarkVision.VisionFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 493]: Feature QuarkVision.VisionFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 551]: Feature QuarkVision.VisionFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 563]: Feature QuarkVision.VisionFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 593]: Feature QuarkVision.VisionFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 580]: Feature QuarkVision.VisionFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 601]: Feature QuarkVision.VisionFeatureImpl does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.437 +0000][QuarkImpl: 609]: Feature QuarkVision.VisionFeatureImpl does not conform to AliceProSubscriptionCheckerConsumer
+👾 [DEBUG][2026-11-17 05:54:55.438 +0000][QuarkImpl: 617]: Feature QuarkVision.VisionFeatureImpl does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.438 +0000][QuarkImpl: 625]: Feature QuarkVision.VisionFeatureImpl does not conform to InternalConfigProviderConsumer
+📗 [INFO][2026-11-17 05:54:55.438 +0000][QuarkImpl: 501]: Feature QuarkVision.VisionFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.438 +0000][QuarkImpl: 633]: Feature QuarkVision.VisionFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.438 +0000][QuarkImpl: 650]: Feature QuarkVision.VisionFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.438 +0000][QuarkImpl: 658]: Feature QuarkVision.VisionFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.438 +0000][QuarkImpl: 666]: Feature QuarkVision.VisionFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.439 +0000][QuarkImpl: 677]: Feature QuarkVision.VisionFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.439 +0000][QuarkImpl: 693]: Feature QuarkVision.VisionFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.439 +0000][QuarkImpl: 704]: Feature QuarkVision.VisionFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.439 +0000][QuarkImpl: 712]: Feature QuarkVision.VisionFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.439 +0000][QuarkImpl: 728]: Feature QuarkVision.VisionFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.440 +0000][QuarkImpl: 736]: Feature QuarkVision.VisionFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.440 +0000][QuarkImpl: 720]: Feature QuarkVision.VisionFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.440 +0000][QuarkImpl: 744]: Feature QuarkVision.VisionFeatureImpl does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.440 +0000][QuarkImpl: 423]: Feature QuarkVision.VisionFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+📗 [INFO][2026-11-17 05:54:55.441 +0000][QuarkImpl: 396]: Feature QuarkReminders.EventsRouterFeature does not conform to LoggerConsumer
+📗 [INFO][2026-11-17 05:54:55.442 +0000][QuarkImpl: 434]: Feature QuarkReminders.EventsRouterFeature does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.442 +0000][QuarkImpl: 461]: Feature QuarkReminders.EventsRouterFeature does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.443 +0000][QuarkImpl: 452]: Feature QuarkReminders.EventsRouterFeature does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.443 +0000][QuarkImpl: 529]: Feature QuarkReminders.EventsRouterFeature does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.443 +0000][QuarkImpl: 469]: Feature QuarkReminders.EventsRouterFeature does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.443 +0000][QuarkImpl: 538]: Feature QuarkReminders.EventsRouterFeature does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.443 +0000][QuarkImpl: 572]: Feature QuarkReminders.EventsRouterFeature does not conform to AuthListener
+📗 [INFO][2026-11-17 05:54:55.444 +0000][QuarkImpl: 477]: Feature QuarkReminders.EventsRouterFeature does not conform to MetricaConsumer
+📗 [INFO][2026-11-17 05:54:55.444 +0000][QuarkImpl: 485]: Feature QuarkReminders.EventsRouterFeature does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.444 +0000][QuarkImpl: 493]: Feature QuarkReminders.EventsRouterFeature does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.444 +0000][QuarkImpl: 551]: Feature QuarkReminders.EventsRouterFeature does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.444 +0000][QuarkImpl: 563]: Feature QuarkReminders.EventsRouterFeature does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.445 +0000][QuarkImpl: 593]: Feature QuarkReminders.EventsRouterFeature does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.445 +0000][QuarkImpl: 580]: Feature QuarkReminders.EventsRouterFeature does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.445 +0000][QuarkImpl: 601]: Feature QuarkReminders.EventsRouterFeature does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.445 +0000][QuarkImpl: 609]: Feature QuarkReminders.EventsRouterFeature does not conform to AliceProSubscriptionCheckerConsumer
+👾 [DEBUG][2026-11-17 05:54:55.445 +0000][QuarkImpl: 617]: Feature QuarkReminders.EventsRouterFeature does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.446 +0000][QuarkImpl: 625]: Feature QuarkReminders.EventsRouterFeature does not conform to InternalConfigProviderConsumer
+📗 [INFO][2026-11-17 05:54:55.446 +0000][QuarkImpl: 501]: Feature QuarkReminders.EventsRouterFeature does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.446 +0000][QuarkImpl: 633]: Feature QuarkReminders.EventsRouterFeature does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.446 +0000][QuarkImpl: 650]: Feature QuarkReminders.EventsRouterFeature does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.446 +0000][QuarkImpl: 658]: Feature QuarkReminders.EventsRouterFeature does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.446 +0000][QuarkImpl: 666]: Feature QuarkReminders.EventsRouterFeature does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.447 +0000][QuarkImpl: 677]: Feature QuarkReminders.EventsRouterFeature does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.447 +0000][QuarkImpl: 693]: Feature QuarkReminders.EventsRouterFeature does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.447 +0000][QuarkImpl: 704]: Feature QuarkReminders.EventsRouterFeature does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.447 +0000][QuarkImpl: 712]: Feature QuarkReminders.EventsRouterFeature does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.447 +0000][QuarkImpl: 728]: Feature QuarkReminders.EventsRouterFeature does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.447 +0000][QuarkImpl: 736]: Feature QuarkReminders.EventsRouterFeature does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.447 +0000][QuarkImpl: 720]: Feature QuarkReminders.EventsRouterFeature does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.448 +0000][QuarkImpl: 744]: Feature QuarkReminders.EventsRouterFeature does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.448 +0000][QuarkImpl: 423]: Feature QuarkReminders.EventsRouterFeature does not conform to CapabilityRegistrationEventConsumer
+📗 [INFO][2026-11-17 05:54:55.448 +0000][QuarkImpl: 396]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to LoggerConsumer
+📗 [INFO][2026-11-17 05:54:55.449 +0000][QuarkImpl: 404]: Feature QuarkReminders.LocalRemindersFeatureImpl does not contain pointer to native feature
+📗 [INFO][2026-11-17 05:54:55.449 +0000][QuarkImpl: 434]: Feature QuarkReminders.LocalRemindersFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.449 +0000][QuarkImpl: 461]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.449 +0000][QuarkImpl: 452]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.449 +0000][QuarkImpl: 469]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.450 +0000][QuarkImpl: 538]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.450 +0000][QuarkImpl: 572]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to AuthListener
+📗 [INFO][2026-11-17 05:54:55.450 +0000][QuarkImpl: 477]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to MetricaConsumer
+📗 [INFO][2026-11-17 05:54:55.450 +0000][QuarkImpl: 485]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.450 +0000][QuarkImpl: 493]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.450 +0000][QuarkImpl: 551]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.451 +0000][QuarkImpl: 563]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.451 +0000][QuarkImpl: 601]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.451 +0000][QuarkImpl: 609]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to AliceProSubscriptionCheckerConsumer
+📗 [INFO][2026-11-17 05:54:55.451 +0000][QuarkImpl: 625]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to InternalConfigProviderConsumer
+📗 [INFO][2026-11-17 05:54:55.451 +0000][QuarkImpl: 501]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to NetworkStateProvider
+📗 [INFO][2026-11-17 05:54:55.452 +0000][QuarkImpl: 650]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.452 +0000][QuarkImpl: 658]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.452 +0000][QuarkImpl: 666]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.452 +0000][QuarkImpl: 677]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.452 +0000][QuarkImpl: 693]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.452 +0000][QuarkImpl: 704]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.453 +0000][QuarkImpl: 712]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.453 +0000][QuarkImpl: 728]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.453 +0000][QuarkImpl: 736]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.453 +0000][QuarkImpl: 720]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.453 +0000][QuarkImpl: 744]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.453 +0000][QuarkImpl: 423]: Feature QuarkReminders.LocalRemindersFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+👾 [DEBUG][2026-11-17 05:54:55.454 +0000][RemindersSyncFeatureImpl: 169]: Logger provided to RemindersSyncFeature
+📗 [INFO][2026-11-17 05:54:55.454 +0000][QuarkImpl: 404]: Feature QuarkReminders.RemindersSyncFeatureImpl does not contain pointer to native feature
+📗 [INFO][2026-11-17 05:54:55.454 +0000][QuarkImpl: 434]: Feature QuarkReminders.RemindersSyncFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.455 +0000][QuarkImpl: 461]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.455 +0000][QuarkImpl: 452]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.455 +0000][QuarkImpl: 529]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.455 +0000][QuarkImpl: 469]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.456 +0000][QuarkImpl: 538]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.456 +0000][QuarkImpl: 477]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to MetricaConsumer
+📗 [INFO][2026-11-17 05:54:55.456 +0000][QuarkImpl: 485]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.456 +0000][QuarkImpl: 493]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.457 +0000][QuarkImpl: 551]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.457 +0000][QuarkImpl: 563]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.457 +0000][QuarkImpl: 593]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.457 +0000][QuarkImpl: 580]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.458 +0000][QuarkImpl: 601]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to UUIDConsumer
+📗 [INFO][2026-11-17 05:54:55.458 +0000][QuarkImpl: 609]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to AliceProSubscriptionCheckerConsumer
+📗 [INFO][2026-11-17 05:54:55.458 +0000][QuarkImpl: 625]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to InternalConfigProviderConsumer
+👾 [DEBUG][2026-11-17 05:54:55.458 +0000][RemindersSyncFeatureImpl: 186]: Action handler provided to RemindersSyncFeature
+👾 [DEBUG][2026-11-17 05:54:55.458 +0000][RemindersSyncFeatureImpl: 63]: Creating new app events listener
+👾 [DEBUG][2026-11-17 05:54:55.458 +0000][DefaultPermissionManager: 72]: Checking permission: notifications
+👾 [DEBUG][2026-11-17 05:54:55.458 +0000][DefaultReminders: 126]: Fetching 100 nearest reminders
+📗 [INFO][2026-11-17 05:54:55.458 +0000][QuarkImpl: 501]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.459 +0000][QuarkImpl: 633]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.459 +0000][QuarkImpl: 650]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to SpeechGPTAliceConsumer
+🤓 [VERBOSE][2026-11-17 05:54:55.459 +0000][RemindersSyncManager: 128]: State changed to: idle
+📗 [INFO][2026-11-17 05:54:55.459 +0000][QuarkImpl: 658]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.460 +0000][QuarkImpl: 666]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.460 +0000][QuarkImpl: 677]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to AliceStateListener
+👾 [DEBUG][2026-11-17 05:54:55.460 +0000][DefaultPermissionManager: 80]: Permission check completed for notifications with status: denied
+📗 [INFO][2026-11-17 05:54:55.460 +0000][QuarkImpl: 693]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to AliceReadinessListener
+👾 [DEBUG][2026-11-17 05:54:55.460 +0000][LocalRemindersFeatureImpl: 115]: Current notification permission status: denied
+📗 [INFO][2026-11-17 05:54:55.460 +0000][QuarkImpl: 704]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+👾 [DEBUG][2026-11-17 05:54:55.460 +0000][LocalRemindersFeatureImpl: 124]: Skipping permission request, status: denied
+📗 [INFO][2026-11-17 05:54:55.460 +0000][QuarkImpl: 712]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.461 +0000][QuarkImpl: 728]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.461 +0000][QuarkImpl: 736]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.461 +0000][QuarkImpl: 720]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.461 +0000][QuarkImpl: 744]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.462 +0000][QuarkImpl: 423]: Feature QuarkReminders.RemindersSyncFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+📗 [INFO][2026-11-17 05:54:55.463 +0000][AppMetricaReporter: 72]: quark_setup_ok: nil
+👾 [DEBUG][2026-11-17 05:54:55.464 +0000][QuarkMobileBridgeImpl: 223]: Quark is successfully started
+👾 [DEBUG][2026-11-17 05:54:55.464 +0000][ProfileImpl: 58]: subscribing to alice pro purchase opening
+👾 [DEBUG][2026-11-17 05:54:55.464 +0000][ProfileImpl: 35]: Setting up canOpenPurchaseScreen: true
+👾 [DEBUG][2026-11-17 05:54:55.466 +0000][DefaultReminders: 131]: Successfully fetched 0 nearest reminders
+👾 [DEBUG][2026-11-17 05:54:55.467 +0000][LocalRemindersFeatureImpl: 299]: Successfully retrieved 0 nearest reminders
+💥 [ERROR][2026-11-17 05:54:55.509 +0000][DivPaletteStorage: 38]: Error loading palette. Error: Error Domain=NSCocoaErrorDomain Code=260 "Не удалось открыть файл «palette.json», так как такого файла не существует." UserInfo={NSFilePath=/var/mobile/Containers/Data/Application/58202D3C-110E-4E4B-911E-52B82F1F61BA/Documents/palette.json, NSURL=file:///var/mobile/Containers/Data/Application/58202D3C-110E-4E4B-911E-52B82F1F61BA/Documents/palette.json, NSUnderlyingError=0x13075b480 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+👾 [DEBUG][2026-11-17 05:54:55.512 +0000][DefaultBlocksProvider: 169]: Got alice state idle
+👾 [DEBUG][2026-11-17 05:54:55.519 +0000][ChatFeatureImpl: 359]: Got suggests []
+👾 [DEBUG][2026-11-17 05:54:55.521 +0000][ChatFeatureImpl: 370]: Streaming state updated: notStreaming
+👾 [DEBUG][2026-11-17 05:54:55.524 +0000][MultichatFeatureImpl: 311]: Switching to default chat defaultChatID
+👾 [DEBUG][2026-11-17 05:54:55.527 +0000][QuarkImpl: 754]: Attempting to register module: QuarkChatModuleImpl
+👾 [DEBUG][2026-11-17 05:54:55.527 +0000][QuarkImpl: 757]: Module registered and appended: QuarkChatModuleImpl
+👾 [DEBUG][2026-11-17 05:54:55.527 +0000][QuarkImpl: 762]: Starting module: QuarkChatModuleImpl
+📗 [INFO][2026-11-17 05:54:55.528 +0000][QuarkImpl: 396]: Feature QuarkChat.ChatFeatureImpl does not conform to LoggerConsumer
+📗 [INFO][2026-11-17 05:54:55.529 +0000][QuarkImpl: 434]: Feature QuarkChat.ChatFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.529 +0000][QuarkImpl: 461]: Feature QuarkChat.ChatFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.529 +0000][QuarkImpl: 452]: Feature QuarkChat.ChatFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.529 +0000][QuarkImpl: 529]: Feature QuarkChat.ChatFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.529 +0000][QuarkImpl: 469]: Feature QuarkChat.ChatFeatureImpl does not conform to ARPCConsumer
+📗 [INFO][2026-11-17 05:54:55.529 +0000][QuarkImpl: 538]: Feature QuarkChat.ChatFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.530 +0000][QuarkImpl: 485]: Feature QuarkChat.ChatFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.530 +0000][QuarkImpl: 493]: Feature QuarkChat.ChatFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.530 +0000][QuarkImpl: 551]: Feature QuarkChat.ChatFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.530 +0000][QuarkImpl: 563]: Feature QuarkChat.ChatFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.530 +0000][QuarkImpl: 593]: Feature QuarkChat.ChatFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.531 +0000][QuarkImpl: 580]: Feature QuarkChat.ChatFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.531 +0000][QuarkImpl: 601]: Feature QuarkChat.ChatFeatureImpl does not conform to UUIDConsumer
+🤓 [VERBOSE][2026-11-17 05:54:55.531 +0000][PaywallOpener: 30]: AliceProSubscriptionChecker was setted
+👾 [DEBUG][2026-11-17 05:54:55.531 +0000][QuarkImpl: 617]: Feature QuarkChat.ChatFeatureImpl does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.532 +0000][QuarkImpl: 501]: Feature QuarkChat.ChatFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.532 +0000][QuarkImpl: 633]: Feature QuarkChat.ChatFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.532 +0000][QuarkImpl: 650]: Feature QuarkChat.ChatFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.533 +0000][QuarkImpl: 666]: Feature QuarkChat.ChatFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.533 +0000][QuarkImpl: 677]: Feature QuarkChat.ChatFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.533 +0000][QuarkImpl: 693]: Feature QuarkChat.ChatFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.533 +0000][QuarkImpl: 704]: Feature QuarkChat.ChatFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+🤓 [VERBOSE][2026-11-17 05:54:55.533 +0000][ChatFeatureImpl: 1284]: ModelKindSetter was setted
+📗 [INFO][2026-11-17 05:54:55.533 +0000][QuarkImpl: 728]: Feature QuarkChat.ChatFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.534 +0000][QuarkImpl: 736]: Feature QuarkChat.ChatFeatureImpl does not conform to ARPCClientConsumer
+🤓 [VERBOSE][2026-11-17 05:54:55.534 +0000][ChatFeatureImpl: 1291]: HackModeSetter was setted
+📗 [INFO][2026-11-17 05:54:55.534 +0000][QuarkImpl: 423]: Feature QuarkChat.ChatFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+📗 [INFO][2026-11-17 05:54:55.535 +0000][QuarkImpl: 396]: Feature QuarkChat.MultichatFeatureImpl does not conform to LoggerConsumer
+📗 [INFO][2026-11-17 05:54:55.535 +0000][QuarkImpl: 404]: Feature QuarkChat.MultichatFeatureImpl does not contain pointer to native feature
+📗 [INFO][2026-11-17 05:54:55.535 +0000][QuarkImpl: 434]: Feature QuarkChat.MultichatFeatureImpl does not contain platform capabilities
+📗 [INFO][2026-11-17 05:54:55.535 +0000][QuarkImpl: 461]: Feature QuarkChat.MultichatFeatureImpl does not conform to EndpointRegistrarConsumer protocol
+📗 [INFO][2026-11-17 05:54:55.535 +0000][QuarkImpl: 452]: Feature QuarkChat.MultichatFeatureImpl does not conform to CapabilityProvider protocol
+📗 [INFO][2026-11-17 05:54:55.536 +0000][QuarkImpl: 529]: Feature QuarkChat.MultichatFeatureImpl does not conform to NativeRemindersProvider
+📗 [INFO][2026-11-17 05:54:55.536 +0000][QuarkImpl: 538]: Feature QuarkChat.MultichatFeatureImpl does not conform to SpotterNativeBinder
+📗 [INFO][2026-11-17 05:54:55.536 +0000][AppMetricaReporter: 72]: Main.Chat.Showed: ["isNew": false, "chat_id": "defaultChatID"]
+👾 [DEBUG][2026-11-17 05:54:55.537 +0000][AppEventPublisher: 26]: App event received: chatOpened
+👾 [DEBUG][2026-11-17 05:54:55.537 +0000][AppEventPublisher: 26]: App event received: chatOpened
+📗 [INFO][2026-11-17 05:54:55.537 +0000][AppMetricaReporter: 72]: Main.Oknyx.Showed: nil
+📗 [INFO][2026-11-17 05:54:55.538 +0000][AppMetricaReporter: 72]: Main.ChatMenu.Showed: ["from": "menu_button"]
+👾 [DEBUG][2026-11-17 05:54:55.538 +0000][AppEventPublisher: 26]: App event received: chatListOpened
+👾 [DEBUG][2026-11-17 05:54:55.538 +0000][AppEventPublisher: 26]: App event received: chatListOpened
+📗 [INFO][2026-11-17 05:54:55.539 +0000][QuarkImpl: 485]: Feature QuarkChat.MultichatFeatureImpl does not conform to AudioSinkConsumer
+📗 [INFO][2026-11-17 05:54:55.539 +0000][QuarkImpl: 493]: Feature QuarkChat.MultichatFeatureImpl does not conform to AudioSourceConsumer
+📗 [INFO][2026-11-17 05:54:55.539 +0000][QuarkImpl: 551]: Feature QuarkChat.MultichatFeatureImpl does not conform to CallsContextConsumer
+📗 [INFO][2026-11-17 05:54:55.539 +0000][QuarkImpl: 563]: Feature QuarkChat.MultichatFeatureImpl does not conform to NativeContextConsumer
+📗 [INFO][2026-11-17 05:54:55.539 +0000][QuarkImpl: 593]: Feature QuarkChat.MultichatFeatureImpl does not conform to PermissionHandlerProviding
+📗 [INFO][2026-11-17 05:54:55.540 +0000][QuarkImpl: 580]: Feature QuarkChat.MultichatFeatureImpl does not conform to PermissionConsumer
+📗 [INFO][2026-11-17 05:54:55.540 +0000][QuarkImpl: 601]: Feature QuarkChat.MultichatFeatureImpl does not conform to UUIDConsumer
+🤓 [VERBOSE][2026-11-17 05:54:55.540 +0000][MultichatFeatureImpl: 1309]: AliceProSubscriptionChecker was setted
+👾 [DEBUG][2026-11-17 05:54:55.540 +0000][QuarkImpl: 617]: Feature QuarkChat.MultichatFeatureImpl does not conform to ActionHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.541 +0000][QuarkImpl: 501]: Feature QuarkChat.MultichatFeatureImpl does not conform to NetworkStateProvider
+👾 [DEBUG][2026-11-17 05:54:55.541 +0000][QuarkImpl: 633]: Feature QuarkChat.MultichatFeatureImpl does not conform to NotificationSchedulerConsumer
+📗 [INFO][2026-11-17 05:54:55.541 +0000][QuarkImpl: 650]: Feature QuarkChat.MultichatFeatureImpl does not conform to SpeechGPTAliceConsumer
+📗 [INFO][2026-11-17 05:54:55.541 +0000][QuarkImpl: 658]: Feature QuarkChat.MultichatFeatureImpl does not conform to ApplicationStateListener
+📗 [INFO][2026-11-17 05:54:55.541 +0000][QuarkImpl: 666]: Feature QuarkChat.MultichatFeatureImpl does not conform to liceResponseListener
+📗 [INFO][2026-11-17 05:54:55.542 +0000][QuarkImpl: 677]: Feature QuarkChat.MultichatFeatureImpl does not conform to AliceStateListener
+📗 [INFO][2026-11-17 05:54:55.542 +0000][QuarkImpl: 693]: Feature QuarkChat.MultichatFeatureImpl does not conform to AliceReadinessListener
+📗 [INFO][2026-11-17 05:54:55.542 +0000][QuarkImpl: 704]: Feature QuarkChat.MultichatFeatureImpl does not conform to  DialogTriggersHandlerConsumer
+📗 [INFO][2026-11-17 05:54:55.542 +0000][QuarkImpl: 712]: Feature QuarkChat.MultichatFeatureImpl does not conform to ModelKindSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.543 +0000][QuarkImpl: 728]: Feature QuarkChat.MultichatFeatureImpl does not conform to PermissionListenerConsumer
+📗 [INFO][2026-11-17 05:54:55.543 +0000][QuarkImpl: 736]: Feature QuarkChat.MultichatFeatureImpl does not conform to ARPCClientConsumer
+📗 [INFO][2026-11-17 05:54:55.543 +0000][QuarkImpl: 720]: Feature QuarkChat.MultichatFeatureImpl does not conform to HackModelSetterConsumer
+📗 [INFO][2026-11-17 05:54:55.543 +0000][QuarkImpl: 744]: Feature QuarkChat.MultichatFeatureImpl does not conform to SkillsListener
+📗 [INFO][2026-11-17 05:54:55.543 +0000][QuarkImpl: 423]: Feature QuarkChat.MultichatFeatureImpl does not conform to CapabilityRegistrationEventConsumer
+👾 [DEBUG][2026-11-17 05:54:55.543 +0000][QuarkImpl: 765]: Module started successfully: QuarkChatModuleImpl
+👾 [DEBUG][2026-11-17 05:54:55.653 +0000][QuarkBridgeScriptProvider: 24]: [QuarkWebChat]: Located QuarkWebChat bundle at: /var/containers/Bundle/Application/F75010FC-DCD5-4B24-849A-F48F22DAFBE9/alice-app.app/QuarkWebChat.bundle
+📗 [INFO][2026-11-17 05:54:55.658 +0000][AppMetricaReporter: 72]: web_chat_webview_init: ["env.custom_session_id": "F42FA41A-58F2-44ED-97D0-9B9DA4177678", "env.theme": "system", "timeout.base_url_request": 10.0, "env.set_text": "nil", "env.listen": false, "timeout.web_auth_sync": 10.0, "url": "https://alice.yandex.ru", "env.alice_deeplink": "nil", "env.locale": "ru_RU"]
+👾 [DEBUG][2026-11-17 05:54:55.660 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_init
+- params: ["env.custom_session_id": "F42FA41A-58F2-44ED-97D0-9B9DA4177678", "env.theme": "system", "timeout.base_url_request": 10.0, "env.set_text": "nil", "env.listen": false, "timeout.web_auth_sync": 10.0, "url": "https://alice.yandex.ru", "env.alice_deeplink": "nil", "env.locale": "ru_RU"]
+🤓 [VERBOSE][2026-11-17 05:54:55.667 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+authSyncStateUpdate(QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(unauthenticated)))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(unauthenticated)))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(unauthenticated)))
+📗 [INFO][2026-11-17 05:54:55.668 +0000][NativeCapabilityRegistry: 42]: [QuarkWebChat]: WebView state: notLoaded, native capability notifications paused
+📗 [INFO][2026-11-17 05:54:55.670 +0000][AppMetricaReporter: 72]: web_chat_webview_view_state: ["value": "loading"]
+👾 [DEBUG][2026-11-17 05:54:55.670 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_view_state
+- params: ["value": "loading"]
+📗 [INFO][2026-11-17 05:54:55.673 +0000][AppMetricaReporter: 72]: web_chat_webview_set_custom_user_agent: ["ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 quark/0.0.1 alice_app_ios/25.15.0"]
+👾 [DEBUG][2026-11-17 05:54:55.674 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_set_custom_user_agent
+- params: ["ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 quark/0.0.1 alice_app_ios/25.15.0"]
+👾 [DEBUG][2026-11-17 05:54:55.674 +0000][QuarkBridgeScriptProvider: 68]: [QuarkWebChat]: Attempting to load quarkBridge.js from bundle: /var/containers/Bundle/Application/F75010FC-DCD5-4B24-849A-F48F22DAFBE9/alice-app.app/QuarkWebChat.bundle
+👾 [DEBUG][2026-11-17 05:54:55.676 +0000][QuarkBridgeScriptProvider: 90]: [QuarkWebChat]: Successfully loaded script quarkBridge.js, size: 22396 characters from /var/containers/Bundle/Application/F75010FC-DCD5-4B24-849A-F48F22DAFBE9/alice-app.app/QuarkWebChat.bundle/quarkBridge.js
+👾 [DEBUG][2026-11-17 05:54:55.676 +0000][QuarkBridgeScriptProvider: 50]: [QuarkWebChat]: Loaded quarkBridge.js
+👾 [DEBUG][2026-11-17 05:54:55.676 +0000][QuarkBridgeScriptProvider: 63]: [QuarkWebChat]: Loaded quarkBridge.js, total size: 22574 characters
+👾 [DEBUG][2026-11-17 05:54:55.680 +0000][QuarkWebChatViewController: 173]: [QuarkWebChat]: Added QuarkBridge script as WKUserScript
+👾 [DEBUG][2026-11-17 05:54:55.682 +0000][EventHandlerBridge: 124]: [QuarkWebChat]: Unregistered message handler: __quarkEventHandler
+👾 [DEBUG][2026-11-17 05:54:55.682 +0000][EventHandlerBridge: 116]: [QuarkWebChat]: Registered message handler: __quarkEventHandler
+👾 [DEBUG][2026-11-17 05:54:55.683 +0000][QuarkWebChatViewController: 273]: [QuarkWebChat]: QuarkNative bridge components configured
+👾 [DEBUG][2026-11-17 05:54:55.685 +0000][VisionFeatureImpl: 31]: Vison: Add vision listener: ClosureVisionListener(showVisionScreen: (Function))
+📗 [INFO][2026-11-17 05:54:55.686 +0000][AppMetricaReporter: 72]: auth: nil
+📗 [INFO][2026-11-17 05:54:55.687 +0000][QuarkService: 947]: Voice reply turned on
+📗 [INFO][2026-11-17 05:54:55.768 +0000][AppMetricaReporter: 72]: http_request: ["code": 200, "client_name": quark-register, "tag": register, "timing_ms": 297, "method": POST]
+📗 [INFO][2026-11-17 05:54:55.769 +0000][AppMetricaReporter: 72]: backend_register_ok: ["attempts": 1]
+💥 [ERROR][2026-11-17 05:54:55.991 +0000][QuarkService: 964]: Failed to set enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to set enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/set_user_settings: Http error with status and code 401")
+📗 [INFO][2026-11-17 05:54:55.997 +0000][QuarkService: 670]: Received config: {
+    aliceTrialRequests =     {
+        enabled = 1;
+    };
+    appRatingConfig =     {
+        afterChatOpenedDelaySeconds = 1;
+        afterImageDownloadedDelaySeconds = "0.3";
+        afterReplyLikedDelaySeconds = "0.1";
+        enableAfterChatOpened = 1;
+        enableAfterImageDownloaded = 1;
+        enableAfterReplyLiked = 1;
+        enabled = 1;
+        feedbackFormURL = "https://forms.yandex.ru/surveys/13732086.3e9ffbb218a4ddb8d5f9404ccfe08b2130e0952e/";
+        minimumAppLaunchCount = 10;
+        reviewURL = "https://itunes.apple.com/app/id6621272550?action=write-review";
+        timeoutMinutes = 131400;
+        useHaptic = 1;
+    };
+    autoListenDisabled = 1;
+    chatListPaginationConfig =     {
+        enabled = 1;
+        limit = 50;
+    };
+    isMemoryEnabled = 1;
+    isNeuroEnabled = 1;
+    isOnboardingEnabled = 1;
+    isTablesEnabled = 1;
+    latestVersion = "1.0";
+    latexConfig =     {
+        enabled = 1;
+        preprocessorReplacements =         {
+            "\\Big" = "";
+        };
+    };
+    nativeChatOnboardingEnabled = 1;
+    newDesignPaywall = 1;
+    quarkVision =     {
+        isEnabled = 1;
+    };
+    reviewVersion = "25.15.1";
+    showModeMarks = 1;
+    showPlus = 1;
+    supportsEnglishTutorFolder = 1;
+    supportsMultiModelDialogs = 1;
+    trialRequestsHidden = 1;
+    updateUrl = "https://apps.apple.com/app/id6621272550";
+    useTextView = 1;
+    webChat =     {
+        isEnabled = 1;
+    };
+}
+👾 [DEBUG][2026-11-17 05:54:56.000 +0000][QuarkService: 685]: Received test_buckets: 1356994,0,44;1173904,0,67;1341319,0,1;1217762,0,16;945524,0,3;950035,0,77;1283447,0,34;1367188,0,5;1357498,0,70;956122,0,3;1245778,0,59;1346811,0,17;1208695,0,71;1288686,0,71;1217513,0,2;1233158,0,12;1145139,0,92;1287409,0,34;1352036,0,70;1229598,0,81;1215900,0,99
+📗 [INFO][2026-11-17 05:54:56.000 +0000][AppMetricaReporter: 72]: alice_app_client_testids_received: ["testIDs": "1356994,0,44;1173904,0,67;1341319,0,1;1217762,0,16;945524,0,3;950035,0,77;1283447,0,34;1367188,0,5;1357498,0,70;956122,0,3;1245778,0,59;1346811,0,17;1208695,0,71;1288686,0,71;1217513,0,2;1233158,0,12;1145139,0,92;1287409,0,34;1352036,0,70;1229598,0,81;1215900,0,99"]
+👾 [DEBUG][2026-11-17 05:54:56.004 +0000][HistogramRecordService: 47]: Recorded histogram event: Quark.Init, time: 1.6567950248718262 seconds
+📗 [INFO][2026-11-17 05:54:56.005 +0000][AppMetricaReporter: 72]: Performance.Quark.Init.Finish: ["time_from_launch": 2658]
+📗 [INFO][2026-11-17 05:54:56.005 +0000][AppMetricaReporter: 72]: Quark start succeeded: nil
+📗 [INFO][2026-11-17 05:54:56.006 +0000][AppMetricaReporter: 72]: plus_pay_sdk_provide_user_status_failure: ["error": "Error Domain=ru.yandex.plus.http_error Code=403 \"(null)\" UserInfo={NSErrorFailingURLStringKey=https://external-api.mediabilling.yandex.ru/api/v14/users/status}"]
+💥 [ERROR][2026-11-17 05:54:56.006 +0000][AppMetricaReporter: 89]: Error: PlusService: Provide user status error: Error Domain=ru.yandex.plus.http_error Code=403 "(null)" UserInfo={NSErrorFailingURLStringKey=https://external-api.mediabilling.yandex.ru/api/v14/users/status}
+📗 [INFO][2026-11-17 05:54:56.023 +0000][AppMetricaReporter: 72]: account_manager_refresh_oauth_token_start: nil
+📗 [INFO][2026-11-17 05:54:56.056 +0000][AppMetricaReporter: 72]: http_request: ["client_name": quark-register, "tag": register, "code": 200, "timing_ms": 284, "method": POST]
+📗 [INFO][2026-11-17 05:54:56.061 +0000][AppMetricaReporter: 72]: backend_register_ok: ["attempts": 1]
+📗 [INFO][2026-11-17 05:54:56.061 +0000][AppMetricaReporter: 72]: auth_ok: nil
+🤓 [VERBOSE][2026-11-17 05:54:56.062 +0000][AliceImpl: 680]: Dropping alice model
+📗 [INFO][2026-11-17 05:54:56.074 +0000][RemindersSyncFeatureImpl: 111]: User authenticated with UID: 1125280583
+👾 [DEBUG][2026-11-17 05:54:56.076 +0000][ChatFeatureImpl: 359]: Got suggests []
+📗 [INFO][2026-11-17 05:54:56.077 +0000][RemindersSyncManager: 151]: Processing authentication
+👾 [DEBUG][2026-11-17 05:54:56.077 +0000][DefaultReminders: 126]: Fetching 100 nearest reminders
+📗 [INFO][2026-11-17 05:54:56.077 +0000][AppMetricaReporter: 72]: Main.NewChat.Succeed: ["chat_id": "F3F60517-17E4-4CDE-9582-D4E801168B53", "from": "Auto"]
+📗 [INFO][2026-11-17 05:54:56.080 +0000][AppMetricaReporter: 72]: execute_action: nil
+👾 [DEBUG][2026-11-17 05:54:56.086 +0000][DefaultReminders: 131]: Successfully fetched 0 nearest reminders
+📗 [INFO][2026-11-17 05:54:56.089 +0000][QuarkService: 768]: Alice successfully authorized
+👾 [DEBUG][2026-11-17 05:54:56.092 +0000][EventsRouterFeature: 78]: Starting sync, attempt: 0
+📗 [INFO][2026-11-17 05:54:56.092 +0000][AppMetricaReporter: 72]: execute_action_ok: nil
+👾 [DEBUG][2026-11-17 05:54:56.094 +0000][LocalRemindersFeatureImpl: 299]: Successfully retrieved 0 nearest reminders
+👾 [DEBUG][2026-11-17 05:54:56.094 +0000][RemindersSyncFeatureImpl: 127]: Starting sync attempt: 0
+📗 [INFO][2026-11-17 05:54:56.095 +0000][AppMetricaReporter: 72]: web_chat_webview_did_appear: nil
+👾 [DEBUG][2026-11-17 05:54:56.095 +0000][RemindersSyncManager: 189]: Sync requested, attempt: 0
+👾 [DEBUG][2026-11-17 05:54:56.096 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_did_appear
+- params: nil
+🤓 [VERBOSE][2026-11-17 05:54:56.096 +0000][RemindersSyncManager: 128]: State changed to: waitingForSync(pendingState: QuarkReminders.SyncState.PendingState.login)
+👾 [DEBUG][2026-11-17 05:54:56.096 +0000][DefaultReminders: 126]: Fetching 100 nearest reminders
+📗 [INFO][2026-11-17 05:54:56.096 +0000][AppMetricaReporter: 72]: web_chat_on_authenticated: ["uid": "1125280583"]
+👾 [DEBUG][2026-11-17 05:54:56.096 +0000][RemindersSyncManager: 116]: Starting authentication process
+👾 [DEBUG][2026-11-17 05:54:56.096 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_on_authenticated
+- params: ["uid": "1125280583"]
+🤓 [VERBOSE][2026-11-17 05:54:56.097 +0000][AuthSyncModel: 164]: [QuarkWebChat]: [AuthModel]: received action:
+authStateChanged(authenticated(uid: 1125280583))
+- oldState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(unauthenticated))
+- newState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583)))
+🤓 [VERBOSE][2026-11-17 05:54:56.098 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+authSyncStateUpdate(QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583))))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(unauthenticated)))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583))))
+📗 [INFO][2026-11-17 05:54:56.098 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_start: ["to": "authenticated(1125280583)", "from": "unauthenticated"]
+👾 [DEBUG][2026-11-17 05:54:56.098 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_start
+- params: ["to": "authenticated(1125280583)", "from": "unauthenticated"]
+🤓 [VERBOSE][2026-11-17 05:54:56.098 +0000][AuthSyncModel: 164]: [QuarkWebChat]: [AuthModel]: received action:
+syncStarted(authenticated(uid: 1125280583))
+- oldState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583)))
+- newState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583)))
+🤓 [VERBOSE][2026-11-17 05:54:56.099 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+authSyncStateUpdate(QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+👾 [DEBUG][2026-11-17 05:54:56.099 +0000][WebAuthorizerImpl: 33]: [QuarkWebChat]: Starting web login
+👾 [DEBUG][2026-11-17 05:54:56.099 +0000][DefaultReminders: 131]: Successfully fetched 0 nearest reminders
+📗 [INFO][2026-11-17 05:54:56.099 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_cookie_exchange_attempt_start: ["attempt": 0]
+📗 [INFO][2026-11-17 05:54:56.100 +0000][AppMetricaReporter: 72]: execute_action: nil
+👾 [DEBUG][2026-11-17 05:54:56.102 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_cookie_exchange_attempt_start
+- params: ["attempt": 0]
+📗 [INFO][2026-11-17 05:54:56.103 +0000][AppMetricaReporter: 72]: execute_action_ok: nil
+👾 [DEBUG][2026-11-17 05:54:56.103 +0000][LocalRemindersFeatureImpl: 299]: Successfully retrieved 0 nearest reminders
+📗 [INFO][2026-11-17 05:54:56.104 +0000][AppMetricaReporter: 72]: directiveStarted: ["payloadType": json, "setraceRequestId": fc4deec7-8ca6-4d48-80f3-39f341e2d7f0, "context": alice_request, "directive": alice_request]
+📗 [INFO][2026-11-17 05:54:56.106 +0000][AppMetricaReporter: 72]: directiveHandled: ["payloadType": json, "directive": alice_request, "context": alice_request, "setraceRequestId": fc4deec7-8ca6-4d48-80f3-39f341e2d7f0]
+💥 [ERROR][2026-11-17 05:54:56.180 +0000][ProfileImpl: 139]: Failed to get native AliceCapability with error: Invalid limits
+[742:37793] [2026-11-17 08:54:56.263] [QuarkChatNative] [error] [multichat_service.cpp:270] Http error with status and code 401 @@LOG_EVENT@@{"module_name":"QuarkChatNative","event_name":"MultichatService error"}@@LOG_EVENT@@
+💥 [ERROR][2026-11-17 05:54:56.264 +0000][AppMetricaReporter: 89]: Error: native_error_log
+💥 [ERROR][2026-11-17 05:54:56.268 +0000][MultichatFeatureImpl: 411]: Failed to load chats list: Error Domain=__QuarkChatListError Code=2 "Http error with status and code 401" UserInfo={NSDebugDescription=Http error with status and code 401}. Error: Error Domain=__QuarkChatListError Code=2 "Http error with status and code 401" UserInfo={NSDebugDescription=Http error with status and code 401}
+📗 [INFO][2026-11-17 05:54:56.300 +0000][AppMetricaReporter: 72]: failedGetSyncInfoRequest: ["code": 403, "passportUid": 1125280583, "body": {"status":"error","message":"AUTH_TOKEN_INVALID"}
+, "reqId": 1794894896291169-16548402976573719757-xwfxdw4mmr5xyt6r-BAL, "authToken": 2.1125280583.791882.1790207245.1758671245090.1.0.11222073.PxnVarucOedmmpBF.K8awFl4hMVeAzTxyltV87QkMOHBnk1Wb***********************************************************************************************************]
+📗 [INFO][2026-11-17 05:54:56.306 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_cookie_exchange_success: nil
+👾 [DEBUG][2026-11-17 05:54:56.307 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_cookie_exchange_success
+- params: nil
+👾 [DEBUG][2026-11-17 05:54:56.307 +0000][WebAuthorizerImpl: 44]: [QuarkWebChat]: Successfully created authorization URL: https://passport.yandex.ru/auth/session/?track_id=7441650fa8a6031f55c828ecd6de6df8c8
+💥 [ERROR][2026-11-17 05:54:56.332 +0000][MainViewModel: 150]: Failed to get enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to get enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/get_user_settings: Http error with status and code 403")
+📗 [INFO][2026-11-17 05:54:56.386 +0000][AppMetricaReporter: 72]: connectionStats: ["connected": 0, "endpointName": uniproxy, "duration": 1485]
+👾 [DEBUG][2026-11-17 05:54:56.388 +0000][AliceImpl: 480]: IO SDK state updated to AliceStateEnumWrapper(rawValue: 0)
+🤓 [VERBOSE][2026-11-17 05:54:56.388 +0000][AliceImpl: 489]: Converted to AliceState idle
+🤓 [VERBOSE][2026-11-17 05:54:56.388 +0000][AliceImpl: 164]: Switch to state idle
+💥 [ERROR][2026-11-17 05:54:56.424 +0000][MainViewModel: 150]: Failed to get enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to get enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/get_user_settings: Http error with status and code 403")
+📗 [INFO][2026-11-17 05:54:56.519 +0000][AppMetricaReporter: 72]: directiveHandled: ["context": reminders_sync_ack_directive, "directive": reminders_sync_ack, "payloadType": json, "setraceRequestId": fc4deec7-8ca6-4d48-80f3-39f341e2d7f0]
+📗 [INFO][2026-11-17 05:54:56.519 +0000][AppMetricaReporter: 72]: directiveCompleted: ["context": alice_request, "setraceRequestId": fc4deec7-8ca6-4d48-80f3-39f341e2d7f0, "directive": alice_request, "result": success, "payloadType": json]
+👾 [DEBUG][2026-11-17 05:54:56.519 +0000][EventsRouterFeature: 83]: Sync succeeded, type: InnerRemindersSyncType(rawValue: 1)
+📗 [INFO][2026-11-17 05:54:56.520 +0000][RemindersSyncFeatureImpl: 134]: Sync succeeded for type: login
+📗 [INFO][2026-11-17 05:54:56.520 +0000][RemindersSyncManager: 194]: Sync acknowledgement received - success: true, type: login
+👾 [DEBUG][2026-11-17 05:54:56.520 +0000][DefaultReminders: 126]: Fetching 100 nearest reminders
+🤓 [VERBOSE][2026-11-17 05:54:56.520 +0000][RemindersSyncManager: 128]: State changed to: authenticated
+👾 [DEBUG][2026-11-17 05:54:56.520 +0000][DefaultReminders: 131]: Successfully fetched 0 nearest reminders
+👾 [DEBUG][2026-11-17 05:54:56.520 +0000][LocalRemindersFeatureImpl: 299]: Successfully retrieved 0 nearest reminders
+💥 [ERROR][2026-11-17 05:54:56.571 +0000][QuarkService: 964]: Failed to set enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to set enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/set_user_settings: Http error with status and code 403")
+📗 [INFO][2026-11-17 05:54:56.583 +0000][AppMetricaReporter: 72]: account_manager_refresh_oauth_token_success: nil
+📗 [INFO][2026-11-17 05:54:56.591 +0000][AppMetricaReporter: 72]: auth: nil
+👾 [DEBUG][2026-11-17 05:54:56.591 +0000][AppMetricaService: 142]: User puid updated: Optional("1125280583")
+📗 [INFO][2026-11-17 05:54:56.593 +0000][AppMetricaReporter: 72]: plus_pay_sdk_provide_user_status_start: nil
+📗 [INFO][2026-11-17 05:54:56.672 +0000][AppMetricaReporter: 72]: plus_pay_sdk_provide_user_status_success: ["hasAlicePro": 0]
+👾 [DEBUG][2026-11-17 05:54:56.673 +0000][AppMetricaService: 131]: User status updated (hasPlus: Optional(true), hasPlus: Optional(false)
+👾 [DEBUG][2026-11-17 05:54:56.673 +0000][AppMetricaService: 131]: User status updated (hasPlus: Optional(true), hasPlus: Optional(false)
+👾 [DEBUG][2026-11-17 05:54:56.673 +0000][AppMetricaService: 131]: User status updated (hasPlus: Optional(true), hasPlus: Optional(false)
+💥 [ERROR][2026-11-17 05:54:56.729 +0000][MainViewModel: 150]: Failed to get enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to get enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/get_user_settings: Http error with status and code 403")
+💥 [ERROR][2026-11-17 05:54:56.788 +0000][ProfileImpl: 139]: Failed to get native AliceCapability with error: Invalid limits
+💥 [ERROR][2026-11-17 05:54:56.834 +0000][MainViewModel: 150]: Failed to get enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to get enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/get_user_settings: Http error with status and code 403")
+💥 [ERROR][2026-11-17 05:54:56.972 +0000][MainViewModel: 150]: Failed to get enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to get enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/get_user_settings: Http error with status and code 403")
+📗 [INFO][2026-11-17 05:54:57.025 +0000][AppMetricaReporter: 72]: http_request: ["timing_ms": 429, "client_name": quark-register, "tag": register, "method": POST, "code": 200]
+📗 [INFO][2026-11-17 05:54:57.027 +0000][AppMetricaReporter: 72]: backend_register_ok: ["attempts": 1]
+📗 [INFO][2026-11-17 05:54:57.027 +0000][AppMetricaReporter: 72]: auth_ok: nil
+🤓 [VERBOSE][2026-11-17 05:54:57.027 +0000][AliceImpl: 680]: Dropping alice model
+📗 [INFO][2026-11-17 05:54:57.028 +0000][AppMetricaReporter: 72]: web_chat_on_authenticated: ["uid": "1125280583"]
+📗 [INFO][2026-11-17 05:54:57.028 +0000][RemindersSyncFeatureImpl: 111]: User authenticated with UID: 1125280583
+👾 [DEBUG][2026-11-17 05:54:57.028 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_on_authenticated
+- params: ["uid": "1125280583"]
+📗 [INFO][2026-11-17 05:54:57.028 +0000][RemindersSyncManager: 151]: Processing authentication
+📗 [INFO][2026-11-17 05:54:57.028 +0000][AppMetricaReporter: 72]: Main.NewChat.Succeed: ["from": "Auto", "chat_id": "E2D7D56E-D707-4A8D-A988-B460D8E7EEA8"]
+👾 [DEBUG][2026-11-17 05:54:57.028 +0000][DefaultReminders: 126]: Fetching 100 nearest reminders
+🤓 [VERBOSE][2026-11-17 05:54:57.028 +0000][AuthSyncModel: 164]: [QuarkWebChat]: [AuthModel]: received action:
+authStateChanged(authenticated(uid: 1125280583))
+- oldState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583)))
+- newState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583)))
+📗 [INFO][2026-11-17 05:54:57.028 +0000][AppMetricaReporter: 72]: execute_action: nil
+🤓 [VERBOSE][2026-11-17 05:54:57.028 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+authSyncStateUpdate(QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583))))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583))))
+📗 [INFO][2026-11-17 05:54:57.029 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_start: ["from": "authenticated(1125280583)", "to": "authenticated(1125280583)"]
+📗 [INFO][2026-11-17 05:54:57.029 +0000][QuarkService: 768]: Alice successfully authorized
+👾 [DEBUG][2026-11-17 05:54:57.029 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_start
+- params: ["from": "authenticated(1125280583)", "to": "authenticated(1125280583)"]
+🤓 [VERBOSE][2026-11-17 05:54:57.029 +0000][AuthSyncModel: 164]: [QuarkWebChat]: [AuthModel]: received action:
+syncStarted(authenticated(uid: 1125280583))
+- oldState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583)))
+- newState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583)))
+📗 [INFO][2026-11-17 05:54:57.029 +0000][AppMetricaReporter: 72]: execute_action_ok: nil
+🤓 [VERBOSE][2026-11-17 05:54:57.029 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+authSyncStateUpdate(QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.unknown(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+👾 [DEBUG][2026-11-17 05:54:57.029 +0000][DefaultReminders: 131]: Successfully fetched 0 nearest reminders
+👾 [DEBUG][2026-11-17 05:54:57.029 +0000][WebAuthorizerImpl: 33]: [QuarkWebChat]: Starting web login
+📗 [INFO][2026-11-17 05:54:57.029 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_cookie_exchange_attempt_start: ["attempt": 0]
+👾 [DEBUG][2026-11-17 05:54:57.029 +0000][LocalRemindersFeatureImpl: 299]: Successfully retrieved 0 nearest reminders
+🤓 [VERBOSE][2026-11-17 05:54:57.029 +0000][RemindersSyncManager: 128]: State changed to: authenticated
+👾 [DEBUG][2026-11-17 05:54:57.030 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_cookie_exchange_attempt_start
+- params: ["attempt": 0]
+👾 [DEBUG][2026-11-17 05:54:57.032 +0000][EventsRouterFeature: 78]: Starting sync, attempt: 0
+👾 [DEBUG][2026-11-17 05:54:57.032 +0000][RemindersSyncFeatureImpl: 127]: Starting sync attempt: 0
+📗 [INFO][2026-11-17 05:54:57.032 +0000][AppMetricaReporter: 72]: connectionStats: ["connected": 1, "endpointName": uniproxy, "duration": 645]
+👾 [DEBUG][2026-11-17 05:54:57.032 +0000][RemindersSyncManager: 189]: Sync requested, attempt: 0
+👾 [DEBUG][2026-11-17 05:54:57.033 +0000][DefaultReminders: 126]: Fetching 100 nearest reminders
+👾 [DEBUG][2026-11-17 05:54:57.033 +0000][AliceImpl: 480]: IO SDK state updated to AliceStateEnumWrapper(rawValue: 0)
+🤓 [VERBOSE][2026-11-17 05:54:57.033 +0000][RemindersSyncManager: 128]: State changed to: authenticated
+👾 [DEBUG][2026-11-17 05:54:57.034 +0000][DefaultReminders: 131]: Successfully fetched 0 nearest reminders
+🤓 [VERBOSE][2026-11-17 05:54:57.034 +0000][AliceImpl: 489]: Converted to AliceState idle
+👾 [DEBUG][2026-11-17 05:54:57.034 +0000][LocalRemindersFeatureImpl: 299]: Successfully retrieved 0 nearest reminders
+🤓 [VERBOSE][2026-11-17 05:54:57.034 +0000][AliceImpl: 164]: Switch to state idle
+💥 [ERROR][2026-11-17 05:54:57.102 +0000][MainViewModel: 150]: Failed to get enabled state for Alice memory. Error: internalClientError(reason: QuarkIOS.InternalErrorReason.unsuccessfulCoreResponse, message: "Failed to get enabled state for Alice memory with error: AliceRemoteMemoryManager failed to perform request /gproxy/get_user_settings: Http error with status and code 403")
+🤓 [VERBOSE][2026-11-17 05:54:57.172 +0000][ProfileImpl: 100]: Alice Pro trial state has been recieved: count 5, limit: 5
+👾 [DEBUG][2026-11-17 05:54:57.173 +0000][ProfileImpl: 83]: Alice model has been updated to base(limits: QuarkContracts.TrialRequestsLimits.provided(remaining: 5, limit: 5))
+🤓 [VERBOSE][2026-11-17 05:54:57.174 +0000][AliceImpl: 143]: Setting aliceModel to pro, hackMode: nil
+📗 [INFO][2026-11-17 05:54:57.229 +0000][QuarkService: 670]: Received config: {
+    aliceMemorySettings = 1;
+    aliceTrialRequests =     {
+        enabled = 1;
+    };
+    appRatingConfig =     {
+        afterChatOpenedDelaySeconds = 1;
+        afterImageDownloadedDelaySeconds = "0.3";
+        afterReplyLikedDelaySeconds = "0.1";
+        enableAfterChatOpened = 1;
+        enableAfterImageDownloaded = 1;
+        enableAfterReplyLiked = 1;
+        enabled = 1;
+        feedbackFormURL = "https://forms.yandex.ru/surveys/13732086.3e9ffbb218a4ddb8d5f9404ccfe08b2130e0952e/";
+        minimumAppLaunchCount = 10;
+        reviewURL = "https://itunes.apple.com/app/id6621272550?action=write-review";
+        timeoutMinutes = 131400;
+        useHaptic = 1;
+    };
+    isMemoryEnabled = 1;
+    isMemoryForAllEnabled = 1;
+    isOnboardingEnabled = 1;
+    latestVersion = "26.28.2";
+    newDesignPaywall = 1;
+    notes =     {
+        calendarPermissionEnabled = 0;
+        enabled = 1;
+    };
+    "permissions_capability" =     {
+        enabled = 1;
+    };
+    reviewVersion = "26.30.1";
+    settingsSupport =     {
+        aliceAISupportURL = "https://yandex.ru/chat?context={\"entrypoint\":\"{\"entrypoint\":\"App\",\"page_url\":\"aliceapp\"}\"}#/user/b3be3f01-72d0-99e0-50c2-cbc527069007";
+        helpURL = "https://alice.yandex.ru/support/ru/assistant/alice-app";
+        isEnabled = 1;
+        showOrdersSupport = 0;
+    };
+    showPlus = 1;
+    speechGPT =     {
+        isEnabled = 0;
+    };
+    stableVersion = "26.30.0";
+    updateUrl = "https://apps.apple.com/app/id6621272550";
+    webChat =     {
+        multiFileInput =         {
+            enabled = 1;
+            limit = 5;
+        };
+        multiFileInputEnabled = 1;
+    };
+}
+👾 [DEBUG][2026-11-17 05:54:57.231 +0000][QuarkService: 685]: Received test_buckets: 1742494,0,97;1618607,0,55;1217762,0,16;945524,0,3;950035,0,77;956122,0,3;1288685,0,37;1669752,0,80;1493492,0,16
+📗 [INFO][2026-11-17 05:54:57.231 +0000][AppMetricaReporter: 72]: alice_app_client_testids_received: ["testIDs": "1742494,0,97;1618607,0,55;1217762,0,16;945524,0,3;950035,0,77;956122,0,3;1288685,0,37;1669752,0,80;1493492,0,16"]
+📗 [INFO][2026-11-17 05:54:57.235 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_cookie_exchange_success: nil
+👾 [DEBUG][2026-11-17 05:54:57.235 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_cookie_exchange_success
+- params: nil
+👾 [DEBUG][2026-11-17 05:54:57.235 +0000][WebAuthorizerImpl: 44]: [QuarkWebChat]: Successfully created authorization URL: https://passport.yandex.ru/auth/session/?track_id=36ad534552443b349180c22b935ce08ac7
+👾 [DEBUG][2026-11-17 05:54:57.258 +0000][MultichatFeatureImpl: 419]: No chats found
+🤓 [VERBOSE][2026-11-17 05:54:58.026 +0000][ProfileImpl: 100]: Alice Pro trial state has been recieved: count 5, limit: 5
+📗 [INFO][2026-11-17 05:54:58.926 +0000][AppMetricaReporter: 72]: Technical.Permission.Granted: ["isGranted": 1, "type": "microphone"]
+📗 [INFO][2026-11-17 05:54:58.927 +0000][PermissionManager: 76]: Mic permission granted: true
+📗 [INFO][2026-11-17 05:54:58.927 +0000][AppMetricaReporter: 72]: Technical.Permission.Requested: ["type": "location"]
+📗 [INFO][2026-11-17 05:54:58.928 +0000][PermissionManager: 28]: All permissions requested
+📗 [INFO][2026-11-17 05:54:59.360 +0000][SceneDelegate: 39]: Checking tracking authorization status
+📗 [INFO][2026-11-17 05:54:59.711 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_success: ["from": "unauthenticated", "to": "authenticated(1125280583)"]
+👾 [DEBUG][2026-11-17 05:54:59.711 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_success
+- params: ["from": "unauthenticated", "to": "authenticated(1125280583)"]
+🤓 [VERBOSE][2026-11-17 05:54:59.711 +0000][AuthSyncModel: 164]: [QuarkWebChat]: [AuthModel]: received action:
+syncCompleted(authenticated(uid: 1125280583))
+- oldState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583)))
+- newState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583)))
+👾 [DEBUG][2026-11-17 05:54:59.925 +0000][EventHandlerBridge: 71]: [QuarkWebChat]: Received event: type=webReady
+👾 [DEBUG][2026-11-17 05:54:59.925 +0000][EventHandlerBridge: 36]: [QuarkWebChat]: Processing event: webReady
+👾 [DEBUG][2026-11-17 05:54:59.925 +0000][WebReadyEventHandler: 27]: [QuarkWebChat]: WebReady event received from JavaScript
+🤓 [VERBOSE][2026-11-17 05:54:59.926 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+webView(QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.Actions.jsWebViewReadyReceived)
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+👾 [DEBUG][2026-11-17 05:54:59.926 +0000][EventHandlerBridge: 45]: [QuarkWebChat]: Event webReady handled successfully
+👾 [DEBUG][2026-11-17 05:55:01.871 +0000][EventHandlerBridge: 71]: [QuarkWebChat]: Received event: type=webReady
+👾 [DEBUG][2026-11-17 05:55:01.871 +0000][EventHandlerBridge: 36]: [QuarkWebChat]: Processing event: webReady
+👾 [DEBUG][2026-11-17 05:55:01.871 +0000][WebReadyEventHandler: 27]: [QuarkWebChat]: WebReady event received from JavaScript
+🤓 [VERBOSE][2026-11-17 05:55:01.871 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+webView(QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.Actions.jsWebViewReadyReceived)
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+👾 [DEBUG][2026-11-17 05:55:01.871 +0000][EventHandlerBridge: 45]: [QuarkWebChat]: Event webReady handled successfully
+📗 [INFO][2026-11-17 05:55:02.047 +0000][AppMetricaReporter: 72]: web_chat_auth_sync_success: ["from": "authenticated(1125280583)", "to": "authenticated(1125280583)"]
+👾 [DEBUG][2026-11-17 05:55:02.048 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_auth_sync_success
+- params: ["from": "authenticated(1125280583)", "to": "authenticated(1125280583)"]
+🤓 [VERBOSE][2026-11-17 05:55:02.048 +0000][AuthSyncModel: 164]: [QuarkWebChat]: [AuthModel]: received action:
+syncCompleted(authenticated(uid: 1125280583))
+- oldState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583)))
+- newState: enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583)))
+🤓 [VERBOSE][2026-11-17 05:55:02.048 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+authSyncStateUpdate(QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.syncing(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+📗 [INFO][2026-11-17 05:55:02.049 +0000][AppMetricaReporter: 72]: web_chat_webview_load: ["url": "https://alice.yandex.ru?platform=alice_app_ios&locale=ru_RU&theme=system&listen=false&custom_session_id=F42FA41A-58F2-44ED-97D0-9B9DA4177678"]
+👾 [DEBUG][2026-11-17 05:55:02.049 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_load
+- params: ["url": "https://alice.yandex.ru?platform=alice_app_ios&locale=ru_RU&theme=system&listen=false&custom_session_id=F42FA41A-58F2-44ED-97D0-9B9DA4177678"]
+📗 [INFO][2026-11-17 05:55:02.054 +0000][AppMetricaReporter: 72]: web_chat_webview_did_start_provisional_navigation: ["url": "https://alice.yandex.ru/?platform=alice_app_ios&locale=ru_RU&theme=system&listen=false&custom_session_id=F42FA41A-58F2-44ED-97D0-9B9DA4177678"]
+👾 [DEBUG][2026-11-17 05:55:02.054 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_did_start_provisional_navigation
+- params: ["url": "https://alice.yandex.ru/?platform=alice_app_ios&locale=ru_RU&theme=system&listen=false&custom_session_id=F42FA41A-58F2-44ED-97D0-9B9DA4177678"]
+🤓 [VERBOSE][2026-11-17 05:55:02.055 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+webView(QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.Actions.loadStarted(<WKNavigation: 0x131174000>))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.notLoaded, authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.loading(request: <WKNavigation: 0x131174000>, source: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.RequestSource.initial), authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+📗 [INFO][2026-11-17 05:55:02.055 +0000][NativeCapabilityRegistry: 42]: [QuarkWebChat]: WebView state: loading(request: <WKNavigation: 0x131174000>, source: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.RequestSource.initial), native capability notifications paused
+👾 [DEBUG][2026-11-17 05:55:02.665 +0000][EventHandlerBridge: 71]: [QuarkWebChat]: Received event: type=webReady
+👾 [DEBUG][2026-11-17 05:55:02.665 +0000][EventHandlerBridge: 36]: [QuarkWebChat]: Processing event: webReady
+👾 [DEBUG][2026-11-17 05:55:02.665 +0000][WebReadyEventHandler: 27]: [QuarkWebChat]: WebReady event received from JavaScript
+🤓 [VERBOSE][2026-11-17 05:55:02.665 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+webView(QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.Actions.jsWebViewReadyReceived)
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.loading(request: <WKNavigation: 0x131174000>, source: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.RequestSource.initial), authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.loading(request: <WKNavigation: 0x131174000>, source: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.RequestSource.initial), authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+👾 [DEBUG][2026-11-17 05:55:02.666 +0000][EventHandlerBridge: 45]: [QuarkWebChat]: Event webReady handled successfully
+📗 [INFO][2026-11-17 05:55:03.220 +0000][AppMetricaReporter: 72]: web_chat_webview_did_finish_navigation: ["url": "https://alice.yandex.ru/?platform=alice_app_ios&locale=ru_RU&theme=system&listen=false&custom_session_id=F42FA41A-58F2-44ED-97D0-9B9DA4177678"]
+👾 [DEBUG][2026-11-17 05:55:03.221 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_did_finish_navigation
+- params: ["url": "https://alice.yandex.ru/?platform=alice_app_ios&locale=ru_RU&theme=system&listen=false&custom_session_id=F42FA41A-58F2-44ED-97D0-9B9DA4177678"]
+🤓 [VERBOSE][2026-11-17 05:55:03.221 +0000][QuarkWebChatViewModel: 36]: [QuarkWebChat]: [QuarkWebChatViewModel]: received action:
+webView(QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.Actions.loadCompleted(<WKNavigation: 0x131174000>))
+- oldState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.loading(request: <WKNavigation: 0x131174000>, source: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.RequestSource.initial), authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+- newState: State(webView: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.loaded(request: <WKNavigation: 0x131174000>, source: QuarkWebChat.WebViewLifecycleState<__C.WKNavigation>.RequestSource.initial), authSync: QuarkWebChat.AuthSyncState.enabled(QuarkWebChat.AuthSyncState.SyncStatus.synced(authenticated(uid: 1125280583))))
+📗 [INFO][2026-11-17 05:55:03.221 +0000][NativeCapabilityRegistry: 37]: [QuarkWebChat]: WebView loaded, initiating native capability notification sequence
+👾 [DEBUG][2026-11-17 05:55:03.223 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: registerPlatformCapability
+👾 [DEBUG][2026-11-17 05:55:03.223 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: registerPlatformCapability
+👾 [DEBUG][2026-11-17 05:55:03.223 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: registerPlatformCapability
+👾 [DEBUG][2026-11-17 05:55:03.224 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: registerPlatformCapability
+👾 [DEBUG][2026-11-17 05:55:03.224 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: registerPlatformCapability
+👾 [DEBUG][2026-11-17 05:55:03.224 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: registerPlatformCapability
+👾 [DEBUG][2026-11-17 05:55:03.224 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: registerPlatformCapability
+👾 [DEBUG][2026-11-17 05:55:03.225 +0000][CommandExecutor: 47]: [QuarkWebChat]: Executing command: notifyAllMainPlatformCapabilitiesAdded
+📗 [INFO][2026-11-17 05:55:03.225 +0000][AppMetricaReporter: 72]: web_chat_webview_view_state: ["value": "ready"]
+👾 [DEBUG][2026-11-17 05:55:03.226 +0000][ClosureMetrica: 39]: [QuarkWebChat]: [Metrica]: EVENT
+- name: web_chat_webview_view_state
+- params: ["value": "ready"]
+📗 [INFO][2026-11-17 05:55:03.229 +0000][AppMetricaReporter: 72]: Performance.Did.Show.UI: ["time_from_launch": 9882]
+📗 [INFO][2026-11-17 05:55:03.230 +0000][AppMetricaReporter: 72]: Main.Showed: ["theme": "dark", "silent_mode": "off", "is_memory_enabled": "on", "listen_right_away": "off"]
+📗 [INFO][2026-11-17 05:55:03.232 +0000][AppMetricaReporter: 72]: Main.LiveButton.Showed: ["view_type": "icon", "from": "input"]
+👾 [DEBUG][2026-11-17 05:55:03.282 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command registerPlatformCapability executed successfully
+📗 [INFO][2026-11-17 05:55:03.282 +0000][NativeCapabilityRegistry: 120]: [QuarkWebChat]: Successfully registered capability in webBridge: CapabilityID(rawValue: "QuarkRemindersCapability")
+👾 [DEBUG][2026-11-17 05:55:03.282 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command registerPlatformCapability executed successfully
+📗 [INFO][2026-11-17 05:55:03.282 +0000][NativeCapabilityRegistry: 120]: [QuarkWebChat]: Successfully registered capability in webBridge: CapabilityID(rawValue: "QuarkAppRatingCapability")
+👾 [DEBUG][2026-11-17 05:55:03.282 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command registerPlatformCapability executed successfully
+📗 [INFO][2026-11-17 05:55:03.282 +0000][NativeCapabilityRegistry: 120]: [QuarkWebChat]: Successfully registered capability in webBridge: CapabilityID(rawValue: "QuarkSkillsCapability")
+👾 [DEBUG][2026-11-17 05:55:03.283 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command registerPlatformCapability executed successfully
+📗 [INFO][2026-11-17 05:55:03.283 +0000][NativeCapabilityRegistry: 120]: [QuarkWebChat]: Successfully registered capability in webBridge: CapabilityID(rawValue: "QuarkDeeplinkCapability")
+👾 [DEBUG][2026-11-17 05:55:03.283 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command registerPlatformCapability executed successfully
+📗 [INFO][2026-11-17 05:55:03.283 +0000][NativeCapabilityRegistry: 120]: [QuarkWebChat]: Successfully registered capability in webBridge: CapabilityID(rawValue: "AliceSettingsCapability")
+👾 [DEBUG][2026-11-17 05:55:03.283 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command registerPlatformCapability executed successfully
+📗 [INFO][2026-11-17 05:55:03.283 +0000][NativeCapabilityRegistry: 120]: [QuarkWebChat]: Successfully registered capability in webBridge: CapabilityID(rawValue: "QuarkChatCapability")
+👾 [DEBUG][2026-11-17 05:55:03.283 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command registerPlatformCapability executed successfully
+📗 [INFO][2026-11-17 05:55:03.283 +0000][NativeCapabilityRegistry: 120]: [QuarkWebChat]: Successfully registered capability in webBridge: CapabilityID(rawValue: "QuarkVisionCapability")
+👾 [DEBUG][2026-11-17 05:55:03.283 +0000][CommandExecutor: 55]: [QuarkWebChat]: Command notifyAllMainPlatformCapabilitiesAdded executed successfully
+👾 [DEBUG][2026-11-17 05:55:03.283 +0000][NativeCapabilityRegistry: 61]: [QuarkWebChat]: Successfully notified JavaScript that native capabilities are ready
+📗 [INFO][2026-11-17 05:55:04.891 +0000][AppMetricaReporter: 72]: directiveStarted: ["setraceRequestId": 4bb6f43e-6c47-451c-b3e7-d2e22bac7df3, "context": alice_request, "payloadType": json, "directive": alice_request]
+📗 [INFO][2026-11-17 05:55:04.895 +0000][AppMetricaReporter: 72]: directiveHandled: ["setraceRequestId": 4bb6f43e-6c47-451c-b3e7-d2e22bac7df3, "directive": alice_request, "context": alice_request, "payloadType": json]
+📗 [INFO][2026-11-17 05:55:05.167 +0000][AppMetricaReporter: 72]: connectionStats: ["connected": 0, "duration": 8134, "endpointName": uniproxy]
+👾 [DEBUG][2026-11-17 05:55:05.173 +0000][AliceImpl: 480]: IO SDK state updated to AliceStateEnumWrapper(rawValue: 0)
+🤓 [VERBOSE][2026-11-17 05:55:05.174 +0000][AliceImpl: 489]: Converted to AliceState idle
+🤓 [VERBOSE][2026-11-17 05:55:05.174 +0000][AliceImpl: 164]: Switch to state idle
+📗 [INFO][2026-11-17 05:55:05.405 +0000][AppMetricaReporter: 72]: directiveHandled: ["context": set_device_timezone_directive, "directive": set_timezone, "setraceRequestId": 4bb6f43e-6c47-451c-b3e7-d2e22bac7df3, "payloadType": json]
+📗 [INFO][2026-11-17 05:55:05.406 +0000][AppMetricaReporter: 72]: directiveHandled: ["context": set_device_location_directive, "directive": set_location, "setraceRequestId": 4bb6f43e-6c47-451c-b3e7-d2e22bac7df3, "payloadType": json]
+📗 [INFO][2026-11-17 05:55:05.407 +0000][AppMetricaReporter: 72]: directiveCompleted: ["context": alice_request, "directive": alice_request, "setraceRequestId": 4bb6f43e-6c47-451c-b3e7-d2e22bac7df3, "result": success, "payloadType": json]
+📗 [INFO][2026-11-17 05:55:09.905 +0000][AppMetricaReporter: 72]: Main.Link.Navigated: ["title": "https://apps.apple.com/app/id6621272550"]
